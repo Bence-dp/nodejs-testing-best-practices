@@ -12,7 +12,7 @@
 
 <br/><br/>
 
-## Authors
+## Authors 
 
 <img width="50" height="50" src="graphics/team/yoni.jpg"/>
 
